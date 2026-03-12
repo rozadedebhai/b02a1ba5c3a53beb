@@ -1,0 +1,165 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.28,0:00:09.28,Default,,0,0,0,,Congratulations.
+Dialogue: 0,0:00:09.56,0:00:11.88,Default,,0,0,0,,You have all held up pretty well.
+Dialogue: 0,0:00:12.04,0:00:13.72,Default,,0,0,0,,But... Uno...
+Dialogue: 0,0:00:15.52,0:00:17.64,Default,,0,0,0,,Leave him to me.
+Dialogue: 0,0:00:17.76,0:00:18.80,Default,,0,0,0,,Stop him!
+Dialogue: 0,0:00:54.36,0:00:58.80,Default,,0,0,0,,Shouldn’t the Pillar Leaders be\Nhiding at a secret location?
+Dialogue: 0,0:00:58.92,0:01:02.16,Default,,0,0,0,,There will be no secret location\Nif you access the mainframe.
+Dialogue: 0,0:01:02.32,0:01:07.28,Default,,0,0,0,,And I won’t let you hurt them.
+Dialogue: 0,0:01:07.40,0:01:09.32,Default,,0,0,0,,A ha ha ha !
+Dialogue: 0,0:01:09.52,0:01:12.32,Default,,0,0,0,,You’re so easy to read...
+Dialogue: 0,0:01:12.44,0:01:17.32,Default,,0,0,0,,I figured that you’ll show up\Nif this place is attacked!
+Dialogue: 0,0:02:23.20,0:02:25.44,Default,,0,0,0,,{\an8}Come on. We have\Nto take the others down.
+Dialogue: 0,0:02:25.52,0:02:28.08,Default,,0,0,0,,Huh? But I can’t use IRIS.
+Dialogue: 0,0:02:30.00,0:02:30.52,Default,,0,0,0,,Then sit on the sidelines.
+Dialogue: 0,0:02:31.16,0:02:34.32,Default,,0,0,0,,I knew you were useless without IRIS.
+Dialogue: 0,0:02:34.64,0:02:36.64,Default,,0,0,0,,Bulat, let’s play ball.
+Dialogue: 0,0:02:38.16,0:02:39.48,Default,,0,0,0,,I can do it!
+Dialogue: 0,0:02:44.24,0:02:44.88,Default,,0,0,0,,Bulat.
+Dialogue: 0,0:02:49.52,0:02:50.44,Default,,0,0,0,,Here.
+Dialogue: 0,0:02:50.56,0:02:51.64,Default,,0,0,0,,What kind of ball is this?
+Dialogue: 0,0:03:10.72,0:03:11.44,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:03:24.08,0:03:25.24,Default,,0,0,0,,Meow!
+Dialogue: 0,0:03:35.76,0:03:36.68,Default,,0,0,0,,Here, take this!
+Dialogue: 0,0:03:37.68,0:03:38.48,Default,,0,0,0,,Eh?
+Dialogue: 0,0:03:49.28,0:03:51.00,Default,,0,0,0,,Hey, that one was mine!
+Dialogue: 0,0:03:52.28,0:03:53.68,Default,,0,0,0,,That’s the last of them...
+Dialogue: 0,0:04:14.84,0:04:17.24,Default,,0,0,0,,There’s nothing you can do, Zain.
+Dialogue: 0,0:04:17.36,0:04:20.04,Default,,0,0,0,,I can read all your attacking moves!
+Dialogue: 0,0:04:38.00,0:04:39.96,Default,,0,0,0,,Yay, Zass!
+Dialogue: 0,0:04:41.96,0:04:44.36,Default,,0,0,0,,Ha! You guys are done!
+Dialogue: 0,0:04:55.48,0:04:56.72,Default,,0,0,0,,Moon!
+Dialogue: 0,0:05:00.12,0:05:04.64,Default,,0,0,0,,You guys are so annoying!
+Dialogue: 0,0:05:29.80,0:05:31.12,Default,,0,0,0,,Meow!
+Dialogue: 0,0:05:32.80,0:05:36.12,Default,,0,0,0,,Darn it! You watch out! I will...
+Dialogue: 0,0:05:36.92,0:05:37.84,Default,,0,0,0,,Hmph...
+Dialogue: 0,0:05:40.68,0:05:42.44,Default,,0,0,0,,Ali, check on IRIS!
+Dialogue: 0,0:05:48.96,0:05:50.20,Default,,0,0,0,,Iman!
+Dialogue: 0,0:05:51.24,0:05:52.40,Default,,0,0,0,,Where’s the other one?
+Dialogue: 0,0:05:52.52,0:05:53.64,Default,,0,0,0,,Here...
+Dialogue: 0,0:05:53.92,0:05:55.44,Default,,0,0,0,,Rudy, put it on quickly!
+Dialogue: 0,0:05:55.96,0:05:57.04,Default,,0,0,0,,Tch!
+Dialogue: 0,0:06:09.00,0:06:10.60,Default,,0,0,0,,Have you given up now?
+Dialogue: 0,0:06:10.72,0:06:12.12,Default,,0,0,0,,Good,
+Dialogue: 0,0:06:12.24,0:06:14.28,Default,,0,0,0,,then I don’t have to waste\Nmy energy on this fight.
+Dialogue: 0,0:06:14.60,0:06:15.72,Default,,0,0,0,,No...
+Dialogue: 0,0:06:16.16,0:06:19.36,Default,,0,0,0,,I now understand your\NIRIS fighting pattern.
+Dialogue: 0,0:06:19.48,0:06:20.44,Default,,0,0,0,,What?
+Dialogue: 0,0:06:20.76,0:06:24.24,Default,,0,0,0,,I’ve been using a different\Ntype of attack all this time,
+Dialogue: 0,0:06:24.32,0:06:26.88,Default,,0,0,0,,just to test your counter moves.
+Dialogue: 0,0:06:27.72,0:06:29.88,Default,,0,0,0,,Now I’m ready.
+Dialogue: 0,0:06:30.32,0:06:33.04,Default,,0,0,0,,Tch... that doesn’t make any sense.
+Dialogue: 0,0:07:10.96,0:07:12.48,Default,,0,0,0,,Gather round...
+Dialogue: 0,0:07:12.64,0:07:14.20,Default,,0,0,0,,I’m going to help Agent Zain! Tsk!
+Dialogue: 0,0:07:14.28,0:07:15.28,Default,,0,0,0,,Tsk...
+Dialogue: 0,0:07:15.60,0:07:19.24,Default,,0,0,0,,get Agent Geetha’s enhancer and\Ntry to treat as many as you can.
+Dialogue: 0,0:07:19.36,0:07:20.96,Default,,0,0,0,,I will go help Ali.
+Dialogue: 0,0:07:21.04,0:07:22.28,Default,,0,0,0,,I’m with you...
+Dialogue: 0,0:07:23.40,0:07:24.52,Default,,0,0,0,,Okay.
+Dialogue: 0,0:07:51.40,0:07:52.80,Default,,0,0,0,,What are you waiting for?
+Dialogue: 0,0:07:53.36,0:07:54.48,Default,,0,0,0,,Carry on!
+Dialogue: 0,0:08:02.60,0:08:03.52,Default,,0,0,0,,No...
+Dialogue: 0,0:08:04.40,0:08:07.20,Default,,0,0,0,,I won’t repeat the same mistake...
+Dialogue: 0,0:08:12.76,0:08:14.60,Default,,0,0,0,,Me too...
+Dialogue: 0,0:08:21.32,0:08:23.04,Default,,0,0,0,,Agent Zain!
+Dialogue: 0,0:08:44.32,0:08:45.88,Default,,0,0,0,,We’re running out of ammo.
+Dialogue: 0,0:08:48.84,0:08:50.08,Default,,0,0,0,,Ali?
+Dialogue: 0,0:09:06.28,0:09:10.00,Default,,0,0,0,,Ahhh, the Super Agent is here...
+Dialogue: 0,0:09:31.60,0:09:32.44,Default,,0,0,0,,Don’t...
+Dialogue: 0,0:09:32.56,0:09:34.36,Default,,0,0,0,,he’ll attack us instead.
+Dialogue: 0,0:09:34.68,0:09:36.00,Default,,0,0,0,,What is happening?
+Dialogue: 0,0:09:36.08,0:09:37.36,Default,,0,0,0,,What’s wrong with ATLAS?
+Dialogue: 0,0:09:37.48,0:09:39.16,Default,,0,0,0,,Override mode...
+Dialogue: 0,0:09:39.84,0:09:43.04,Default,,0,0,0,,It might have increased the\Nprocessing rate to more optimal levels.
+Dialogue: 0,0:09:59.36,0:10:01.92,Default,,0,0,0,,Ali will lose if this continues!
+Dialogue: 0,0:10:22.28,0:10:23.88,Default,,0,0,0,,Alicia, don’t!
+Dialogue: 0,0:10:32.08,0:10:35.04,Default,,0,0,0,,Override... didn’t attack her?
+Dialogue: 0,0:10:47.64,0:10:49.60,Default,,0,0,0,,Hey... how did you do that?
+Dialogue: 0,0:10:50.92,0:10:53.44,Default,,0,0,0,,Using ATLAS Override...
+Dialogue: 0,0:10:53.84,0:10:56.04,Default,,0,0,0,,But... how do we understand it?
+Dialogue: 0,0:10:56.52,0:10:59.20,Default,,0,0,0,,Don’t think.\NAct based on your reflexes...
+Dialogue: 0,0:10:59.52,0:11:02.92,Default,,0,0,0,,All the information we need has\Nbeen provided through ATLAS.
+Dialogue: 0,0:11:15.12,0:11:17.32,Default,,0,0,0,,No matter how many of you there are,
+Dialogue: 0,0:11:17.44,0:11:19.72,Default,,0,0,0,,I will never be defeated!
+Dialogue: 0,0:12:18.12,0:12:21.20,Default,,0,0,0,,MATA... is... mine!
+Dialogue: 0,0:12:22.96,0:12:24.00,Default,,0,0,0,,Impossible...
+Dialogue: 0,0:12:29.44,0:12:32.92,Default,,0,0,0,,I will destroy all of you!
+Dialogue: 0,0:12:53.64,0:12:55.36,Default,,0,0,0,,You will not get away!
+Dialogue: 0,0:13:04.08,0:13:05.08,Default,,0,0,0,,Sir...
+Dialogue: 0,0:13:05.20,0:13:08.68,Default,,0,0,0,,Get your friends and\Nget out of here...
+Dialogue: 0,0:13:09.64,0:13:10.84,Default,,0,0,0,,quick!
+Dialogue: 0,0:13:16.44,0:13:17.52,Default,,0,0,0,,Agent Zain?
+Dialogue: 0,0:13:17.64,0:13:23.16,Default,,0,0,0,,Go. I will stop him from\Ncontrolling the mainframe.
+Dialogue: 0,0:13:23.48,0:13:25.24,Default,,0,0,0,,-But I can help...\N-Alicia.
+Dialogue: 0,0:13:26.60,0:13:29.96,Default,,0,0,0,,Execute the Gegas Protocol.
+Dialogue: 0,0:13:31.04,0:13:35.60,Default,,0,0,0,,Hahahaha!\NThat is so touching.
+Dialogue: 0,0:14:35.84,0:14:38.20,Default,,0,0,0,,Still no news on Rizwan?
+Dialogue: 0,0:14:39.52,0:14:40.76,Default,,0,0,0,,No.
+Dialogue: 0,0:15:18.60,0:15:20.36,Default,,0,0,0,,Hm? Where’s Ali?
+Dialogue: 0,0:15:21.08,0:15:22.20,Default,,0,0,0,,I don’t know...
+Dialogue: 0,0:15:22.28,0:15:24.12,Default,,0,0,0,,he hasn’t answered our calls.
+Dialogue: 0,0:15:24.24,0:15:26.00,Default,,0,0,0,,Maybe she’s crying--
+Dialogue: 0,0:15:26.08,0:15:27.52,Default,,0,0,0,,{\i1}--Hey, shut it!{\i0}
+Dialogue: 0,0:16:10.04,0:16:12.24,Default,,0,0,0,,What exactly is this?
+Dialogue: 0,0:16:12.48,0:16:13.68,Default,,0,0,0,,Zero marks!
+Dialogue: 0,0:16:13.80,0:16:14.80,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:16:14.88,0:16:17.52,Default,,0,0,0,,Tsk, this is all your\Nfault... so unreliable.
+Dialogue: 0,0:16:21.04,0:16:22.20,Default,,0,0,0,,{\i1}Next!{\i0}
+Dialogue: 0,0:16:25.40,0:16:28.48,Default,,0,0,0,,Err... I managed\Nto complete this rocket.
+Dialogue: 0,0:16:28.56,0:16:31.92,Default,,0,0,0,,But the engine...\Nis a bit of a problem.
+Dialogue: 0,0:16:32.04,0:16:34.24,Default,,0,0,0,,Ha... no need for excuses.\NShow me, quick!
+Dialogue: 0,0:16:39.92,0:16:42.12,Default,,0,0,0,,-Hmmh! Zer...\N-Hang on! Hang on!
+Dialogue: 0,0:16:42.64,0:16:44.00,Default,,0,0,0,,The engine is here...
+Dialogue: 0,0:16:48.12,0:16:49.40,Default,,0,0,0,,Try it now...
+Dialogue: 0,0:16:51.56,0:16:53.20,Default,,0,0,0,,Hey, control it, quick...
+Dialogue: 0,0:17:05.32,0:17:08.52,Default,,0,0,0,,Mmmm... good.\NVery good.
+Dialogue: 0,0:17:08.72,0:17:09.72,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:17:10.08,0:17:11.08,Default,,0,0,0,,{\i1}-C!{\i0}\N-Huh?
+Dialogue: 0,0:17:11.20,0:17:12.24,Default,,0,0,0,,But you said it’s good?
+Dialogue: 0,0:17:12.36,0:17:14.20,Default,,0,0,0,,Who asked you to come late?
+Dialogue: 0,0:17:16.08,0:17:18.88,Default,,0,0,0,,It’s alright.\NAs long as you don’t fail.
+Dialogue: 0,0:17:20.76,0:17:22.20,Default,,0,0,0,,Er... Viktor.
+Dialogue: 0,0:17:22.44,0:17:25.24,Default,,0,0,0,,I apologise about the other day.
+Dialogue: 0,0:17:25.32,0:17:27.40,Default,,0,0,0,,Hey... it’s alright,
+Dialogue: 0,0:17:27.48,0:17:28.84,Default,,0,0,0,,I don’t mind at all.
+Dialogue: 0,0:17:28.96,0:17:31.08,Default,,0,0,0,,You’ll show me your stamp\Ncollection later, okay?
+Dialogue: 0,0:17:31.64,0:17:33.60,Default,,0,0,0,,Aa... okay.
+Dialogue: 0,0:17:38.24,0:17:41.92,Default,,0,0,0,,How much longer before you are\Nready to go on a mission?
+Dialogue: 0,0:17:44.88,0:17:48.24,Default,,0,0,0,,I think I’ll never be ready...
+Dialogue: 0,0:17:48.64,0:17:54.08,Default,,0,0,0,,I find it hard to believe\Nthat another Pillar Leader is gone...
+Dialogue: 0,0:17:54.60,0:17:56.80,Default,,0,0,0,,What will happen to MATA after this?
+Dialogue: 0,0:17:57.60,0:17:58.92,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:17:59.04,0:18:00.56,Default,,0,0,0,,MATA still has us, right?
+Dialogue: 0,0:18:01.80,0:18:05.76,Default,,0,0,0,,Agent Zain has put\Nso much trust in us... in you!
+Dialogue: 0,0:18:06.08,0:18:08.16,Default,,0,0,0,,I want you to be the super-agent
+Dialogue: 0,0:18:08.24,0:18:10.92,Default,,0,0,0,,we've always hoped for from\Nthe IRIS project.
+Dialogue: 0,0:18:11.56,0:18:16.04,Default,,0,0,0,,You must unite the young agents.
+Dialogue: 0,0:18:16.68,0:18:20.52,Default,,0,0,0,,He sacrificed himself\Nto make sure we stay alive.
+Dialogue: 0,0:18:20.64,0:18:22.64,Default,,0,0,0,,We can’t give up now,
+Dialogue: 0,0:18:22.72,0:18:24.68,Default,,0,0,0,,we have to continue his fight.
+Dialogue: 0,0:18:29.32,0:18:31.60,Default,,0,0,0,,So? Are you in?
+Dialogue: 0,0:18:47.12,0:18:48.24,Default,,0,0,0,,He has returned...
+Dialogue: 0,0:18:48.40,0:18:50.08,Default,,0,0,0,,Rama just reported in.
+Dialogue: 0,0:18:50.20,0:18:52.88,Default,,0,0,0,,Really? haha... good...
+Dialogue: 0,0:18:53.16,0:18:57.36,Default,,0,0,0,,it’ll be such a waste if he\Nquits after being so well trained.
+Dialogue: 0,0:18:57.48,0:18:59.80,Default,,0,0,0,,And his talent in inventing ATLAS...
+Dialogue: 0,0:18:59.92,0:19:01.36,Default,,0,0,0,,Oh... yes...
+Dialogue: 0,0:19:01.68,0:19:04.96,Default,,0,0,0,,His ability has improved\Na lot compared to the start.
+Dialogue: 0,0:19:05.32,0:19:10.08,Default,,0,0,0,,I think he has the potential to be\None of the greatest MATA agents.
+Dialogue: 0,0:19:10.20,0:19:11.56,Default,,0,0,0,,That’s for sure.
+Dialogue: 0,0:19:11.88,0:19:13.80,Default,,0,0,0,,It is in his blood.
+Dialogue: 0,0:19:14.52,0:19:16.16,Default,,0,0,0,,What do you mean?
